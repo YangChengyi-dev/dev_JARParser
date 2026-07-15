@@ -1,0 +1,4 @@
+# JARParser 依赖
+# 核心依赖（内置库无需额外安装）: zipfile, struct, re, os, pathlib, dataclasses, typing, argparse, tkinter
+Pillow>=9.0.0
+pyinstaller>=6.0.0

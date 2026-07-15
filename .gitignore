@@ -1,0 +1,30 @@
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+
+# PyInstaller 构建产物
+build/
+dist/
+*.spec.bak
+
+# 测试输出
+_test_output/
+_test_cli/
+_analysis/
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
